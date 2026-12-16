@@ -25,7 +25,7 @@ For every concept, I will:
 ## ✅ Completed Concepts
 
 1. variables -  ✅
-2. operators -  ✅ 
+2. operators -  ✅
 
 ## 📈 My Commitment
 

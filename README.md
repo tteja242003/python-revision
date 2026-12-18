@@ -27,6 +27,7 @@ For every concept, I will:
 1. variables -  ✅
 2. operators -  ✅ 
 3. data types  - ✅
+4. conditional statements - ✅
 
 ## 📈 My Commitment
 
